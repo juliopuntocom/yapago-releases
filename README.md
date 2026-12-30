@@ -1,0 +1,2 @@
+# yapago-releases
+VERSIONAMIENTO DE YAPAGO
